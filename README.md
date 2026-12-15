@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # preethiJp_developer_portfolio
 Personal developer portfolio built with React and Vite, featuring projects, work experience, skills, services, and contact links.
 =======
@@ -26,5 +25,5 @@ Personal portfolio website built with **React** and **Vite**, showcasing my proj
 1. **Clone the repository**
    ```bash
    git clone [https://github.com/preethi-0117/preethiJp_developer_portfolio.git](https://github.com/preethi-0117/preethiJp_developer_portfolio.git)
-   cd your-repo-name
->>>>>>> 63f346d (Initial commit: developer portfolio)
+   
+
