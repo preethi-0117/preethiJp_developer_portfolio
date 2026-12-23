@@ -10,16 +10,17 @@ function Hero() {
         <p className="hero-intro">Hello, I'm Preethi 👋</p>
 
         <h1>
-          I build digital
+          I build fast, modern
           <br />
-          experiences that
+          web applications
           <br />
-          <span className="highlight-text">feel different.</span>
+          <span className="highlight-text">built to scale.</span>
         </h1>
 
         <p className="hero-description">
-          I turn ideas into beautiful, responsive and user-friendly websites.
-          Focused on thoughtful design, clean code and smooth experiences.
+          Frontend Developer with ~2 years of experience crafting responsive
+          React interfaces, smooth interactions, and API-driven web
+          applications.
         </p>
 
         <div className="hero-actions">
@@ -33,16 +34,16 @@ function Hero() {
 
         <div className="hero-bottom">
           <div className="hero-stat">
-            <strong>2</strong>
-            <span>Years of experience</span>
+            <strong>~2 Yrs</strong>
+            <span>Frontend experience</span>
           </div>
           <div className="hero-stat">
             <strong>React</strong>
-            <span>Frontend development</span>
+            <span>Modern web apps</span>
           </div>
           <div className="hero-stat">
-            <strong>UI/UX</strong>
-            <span>User-focused design</span>
+            <strong>API & Cloud</strong>
+            <span>Serverless integration</span>
           </div>
         </div>
       </div>
@@ -53,7 +54,7 @@ function Hero() {
 
         <div className="hero-card hero-card-main">
           <div className="card-topline">
-            <span>CREATIVE DEVELOPER</span>
+            <span>FRONTEND ENGINEER</span>
             <span className="card-star">✳</span>
           </div>
 
@@ -61,8 +62,8 @@ function Hero() {
 
           <div className="hero-card-bottom">
             <div>
-              <span className="small-label">DESIGNING WITH</span>
-              <h3>Purpose & passion.</h3>
+              <span className="small-label">BUILDING WITH</span>
+              <h3>Precision & clarity.</h3>
             </div>
             <span className="card-arrow">↗</span>
           </div>

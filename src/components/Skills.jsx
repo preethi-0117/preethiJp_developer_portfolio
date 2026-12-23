@@ -1,4 +1,3 @@
-
 const skillGroups = [
   {
     title: "Languages",
@@ -11,6 +10,7 @@ const skillGroups = [
     skills: [
       "HTML5",
       "CSS3",
+      "SCSS",
       "React.js",
       "Tailwind CSS",
       "Redux",
@@ -34,8 +34,8 @@ const skillGroups = [
   },
   {
     title: "Tools & Workflow",
-    description: "Tools I use to build and collaborate",
-    skills: ["Git", "GitHub", "GitLab", "VS Code", "Figma"],
+    description: "Tools I use to build, test, and collaborate",
+    skills: ["Git", "GitHub", "GitLab", "VS Code", "Postman", "Figma"],
   },
 ];
 
@@ -53,8 +53,8 @@ function Skills() {
             </h2>
           </div>
           <p>
-            The technologies and tools I use to create, improve and deliver
-            web experiences.
+            The technologies and tools I use to build, connect, and deliver
+            reliable web applications.
           </p>
         </div>
 
@@ -63,7 +63,7 @@ function Skills() {
             <article className="skill-card reveal" key={group.title}>
               <div className="skill-card-heading">
                 <span>0{index + 1}</span>
-                <span className="skill-symbol">
+                <span className="skill-symbol" aria-hidden="true">
                   {["✳", "⌘", "◈", "✦"][index]}
                 </span>
               </div>

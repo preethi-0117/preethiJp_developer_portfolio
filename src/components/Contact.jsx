@@ -19,19 +19,21 @@ function Contact() {
       <div className="section-shell">
         <div className="contact-panel reveal">
           <div className="contact-top">
-            <span className="eyebrow">HAVE A PROJECT IN MIND?</span>
-            <span className="contact-star">✳</span>
+            <span className="eyebrow">GET IN TOUCH</span>
+            <span className="contact-star" aria-hidden="true">
+              ✳
+            </span>
           </div>
 
           <h2>
-            Let's make
+            Let&apos;s build
             <br />
             something <span>great.</span>
           </h2>
 
           <p>
-            Have an idea, an opportunity or just want to say hello? I'd love
-            to hear from you.
+            Looking for a React frontend developer, a project collaborator, or
+            have a question about my work? Feel free to reach out.
           </p>
 
           <a className="contact-button" href={`mailto:${email}`}>
@@ -39,9 +41,9 @@ function Contact() {
           </a>
 
           <div className="contact-bottom">
-            <span>AVAILABLE FOR NEW OPPORTUNITIES</span>
+            <span>OPEN TO ROLES &amp; SELECT PROJECTS</span>
             <span className="contact-status">
-              <i /> Let's connect
+              <i aria-hidden="true" /> Available to connect
             </span>
           </div>
         </div>
@@ -59,8 +61,8 @@ function Contact() {
 
               <h3 className="contact-utility-heading">{email}</h3>
               <p className="contact-utility-sub">
-                Best for project inquiries, freelance roles, or full-time
-                opportunities.
+                Best for full-time frontend roles, freelance web builds, or
+                project inquiries.
               </p>
             </div>
 
@@ -96,8 +98,8 @@ function Contact() {
                 Code, career &amp; CV.
               </h3>
               <p className="contact-utility-sub">
-                Browse my repositories, view my experience, or download my
-                updated resume.
+                Explore my code repositories, view my profile, or download my
+                latest resume.
               </p>
             </div>
 

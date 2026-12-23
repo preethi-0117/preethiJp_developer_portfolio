@@ -4,9 +4,9 @@ const navLinks = [
   { label: "Home", href: "#home" },
   { label: "Work", href: "#work" },
   { label: "Experience", href: "#experience" },
+  { label: "Skills", href: "#skills" },
   { label: "Services", href: "#services" },
   { label: "About", href: "#about" },
-  { label: "Skills", href: "#skills" },
 ];
 
 function Navbar() {

@@ -2,30 +2,30 @@ const services = [
   {
     number: "01",
     icon: "✳",
-    title: "Frontend Development",
+    title: "React Web Development",
     description:
-      "Building responsive, reliable and maintainable interfaces using modern frontend technologies.",
+      "Building fast, modular web applications using React, JavaScript, and TypeScript with clean, maintainable component architecture.",
   },
   {
     number: "02",
     icon: "⌘",
-    title: "Responsive Web Design",
+    title: "Figma-to-Code & Responsive UI",
     description:
-      "Creating layouts that look and work beautifully across mobile, tablet and desktop screens.",
+      "Translating Figma designs into pixel-accurate, mobile-first interfaces using Tailwind CSS and SCSS across all screen sizes.",
   },
   {
     number: "03",
-    icon: "↗",
-    title: "Interactive Experiences",
+    icon: "◈",
+    title: "API & Serverless Integration",
     description:
-      "Adding thoughtful interactions, animations and intuitive navigation to improve usability.",
+      "Connecting frontends with REST APIs, Node.js, AWS Lambda, and DynamoDB to power dynamic, real-time web workflows.",
   },
   {
     number: "04",
-    icon: "◈",
-    title: "Website Improvements",
+    icon: "↗",
+    title: "UI Refactoring & Polish",
     description:
-      "Improving existing websites with cleaner layouts, reusable components and better user experiences.",
+      "Improving existing web apps with reusable components, smooth scroll/hover interactions, and cleaner layout consistency.",
   },
 ];
 
@@ -43,8 +43,8 @@ function Services() {
             </h2>
           </div>
           <p>
-            From the first layout to the final interaction, I care about
-            creating digital experiences that are simple and effective.
+            From Figma layouts to live API-driven applications, I focus on
+            building responsive interfaces that are clean, fast, and reliable.
           </p>
         </div>
 
@@ -53,7 +53,9 @@ function Services() {
             <article className="service-card reveal" key={service.number}>
               <div className="service-card-top">
                 <span className="service-number">{service.number}</span>
-                <span className="service-icon">{service.icon}</span>
+                <span className="service-icon" aria-hidden="true">
+                  {service.icon}
+                </span>
               </div>
               <h3>{service.title}</h3>
               <p>{service.description}</p>

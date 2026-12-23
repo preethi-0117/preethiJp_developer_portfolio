@@ -40,9 +40,9 @@ useEffect(() => {
         <Hero />
         <Projects />
         <Experience />
+        <Skills />
         <Services />
         <About />
-        <Skills />
         <Contact />
       </main>
       <Footer />

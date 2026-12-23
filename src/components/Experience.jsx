@@ -4,19 +4,19 @@ const experiences = [
   {
     index: "01",
     symbol: "✦",
-    role: "Frontend & Full-Stack Developer",
+    role: "Frontend Developer",
     company: "Althi Solutions",
     type: "Full-Time",
     period: "2024 — Present",
     focusLabel: "Core Focus",
     focusValue: "React UI + AWS Serverless",
     summary:
-      "Building responsive web interfaces with React while developing and integrating scalable serverless APIs and cloud databases.",
+      "Building responsive React web applications while developing and integrating RESTful AWS serverless APIs and cloud databases.",
     highlights: [
-      "Architected responsive, component-based web applications and multi-branch booking workflows using React, JavaScript, and TypeScript.",
-      "Crafted clean, scalable UI architectures with Tailwind CSS and SCSS, ensuring cross-device consistency and smooth user interactions.",
-      "Built and deployed RESTful serverless endpoints using Node.js and AWS Lambda to power real-time form processing and business logic.",
-      "Structured NoSQL schemas and managed high-availability data operations in AWS DynamoDB for user registrations and dynamic content.",
+      "Built responsive, component-based web applications and multi-branch booking workflows using React, JavaScript, and TypeScript.",
+      "Implemented clean, maintainable UI layouts with Tailwind CSS and SCSS, ensuring cross-device consistency and fast load performance.",
+      "Developed and integrated RESTful serverless endpoints with Node.js and AWS Lambda to handle real-time form submissions and booking logic.",
+      "Designed NoSQL data structures and managed high-availability operations in AWS DynamoDB for user registrations and dynamic content.",
     ],
     technologies: [
       "React",
